@@ -18,7 +18,8 @@ export default {
   server: {
     proxy: { "/api": process.env.VITE_API || "http://127.0.0.1:8000" },
   },
-  plugins: shared ? [] : [(await import(["@tailwindcss", "vite"].join("/"))).default()],
+  plugins: shared
+    ? []
+    : [(await import(["@tailwindcss", "vite"].join("/"))).default()],
   resolve: { alias },
 };
-
