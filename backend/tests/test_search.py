@@ -1,15 +1,16 @@
 import pytest
+
 from backend.data.catalogue import generate
-from backend.search.tokenizer import tokenize, normalize_query
+from backend.search.filters import Options, discount
 from backend.search.inverted_index import InvertedIndex
 from backend.search.linear import linear_search
-from backend.search.trie import Trie
-from backend.search.spell_checker import levenshtein_distance, trace
-from backend.search.ranking import tf, idf, Ranker
-from backend.search.top_k import get_top_k
+from backend.search.ranking import Ranker, idf, tf
 from backend.search.search_engine import SearchEngine
 from backend.search.similarity import Related, cosine_similarity
-from backend.search.filters import Options, discount
+from backend.search.spell_checker import levenshtein_distance, trace
+from backend.search.tokenizer import normalize_query, tokenize
+from backend.search.top_k import get_top_k
+from backend.search.trie import Trie
 
 
 @pytest.fixture(scope="module")

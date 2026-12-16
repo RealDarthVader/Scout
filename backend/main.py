@@ -1,19 +1,21 @@
 """One read-only snapshot per local application process."""
 
-from contextlib import asynccontextmanager
 import json
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
+
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
-from .database import database, catalogue
-from .search.search_engine import SearchEngine
+
+from .analytics import record, summary
+from .database import catalogue, database
 from .search.filters import Options
+from .search.search_engine import SearchEngine
 from .search.similarity import Related
 from .search.spell_checker import trace
-from .search.tokenizer import normalize_text, normalize_query
+from .search.tokenizer import normalize_query, normalize_text
 from .search.top_k import get_top_k
-from .analytics import summary, record
 
 
 def rebuild(app):

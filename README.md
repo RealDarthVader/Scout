@@ -30,7 +30,7 @@ In a second PowerShell terminal, point SCOUT_MODULES at an existing node_modules
 
 ```powershell
 Set-Location frontend
-$env:SCOUT_MODULES = (Resolve-Path 'D:\FastApi_F1sim\Frontend\node_modules').Path
+$env:SCOUT_MODULES = (Resolve-Path 'D:\existing-project\frontend\node_modules').Path
 $env:Path = "$env:SCOUT_MODULES\.bin;$env:Path"
 npm.cmd run dev -- --host 127.0.0.1
 ```

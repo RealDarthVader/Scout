@@ -1,16 +1,25 @@
 """Run from the repository root. Never opens Scout's normal SQLite file."""
 
-import argparse, csv, gc, json, math, platform, random, sqlite3, sys
+import argparse
+import csv
+import gc
+import json
+import math
+import platform
+import random
+import sqlite3
+import sys
+from pathlib import Path
 from statistics import mean, median
 from time import perf_counter_ns
-from pathlib import Path
-from backend.data.catalogue import generate, SEED
-from backend.search.linear import scan, forward
+
+from backend.data.catalogue import SEED, generate
+from backend.search.linear import forward, scan
 from backend.search.search_engine import SearchEngine
+from backend.search.similarity import Related
+from backend.search.spell_checker import levenshtein_distance
 from backend.search.tokenizer import normalize_query
 from backend.search.top_k import get_top_k
-from backend.search.spell_checker import levenshtein_distance
-from backend.search.similarity import Related
 from backend.search.trie import TrieNode
 
 OUTPUT = Path("benchmarks/results")
@@ -146,7 +155,7 @@ def run_size(n, reps, out):
         )
         out["retrieval"].append(row)
     sql.close()
-    del docs
+    docs.clear()
     trie = engine.trie
     for prefix in ("w", "wire", "wireless h", "xyzq"):
 

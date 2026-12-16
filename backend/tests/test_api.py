@@ -1,8 +1,9 @@
 import pytest
 from fastapi.testclient import TestClient
-from backend.main import app, rebuild
-from backend.database import database, save, catalogue
+
 from backend.data.catalogue import generate
+from backend.database import catalogue, database, save
+from backend.main import app, rebuild
 
 
 @pytest.fixture

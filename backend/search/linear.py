@@ -1,4 +1,5 @@
 from time import perf_counter_ns
+
 from .tokenizer import field_tokens, normalize_query
 
 

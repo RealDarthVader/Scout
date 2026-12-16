@@ -282,6 +282,7 @@ nav a[aria-current] {
   scrollbar-width: thin;
 }
 .strip a {
+  flex: 0 0 auto;
   background: white;
   display: flex;
   align-items: center;

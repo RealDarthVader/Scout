@@ -1,6 +1,8 @@
-from statistics import mean, median
 from collections import Counter
+from statistics import mean, median
+
 from sqlalchemy import select
+
 from .database import events
 
 

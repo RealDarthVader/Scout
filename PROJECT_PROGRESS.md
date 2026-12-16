@@ -27,4 +27,14 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 22 DOCUMENTATION
 - [x] 23 INTERVIEW PREPARATION
 - [x] 24 STUDENT LEARNING GUIDE
-- [ ] 25 FINAL QUALITY ASSURANCE
+- [x] 25 FINAL QUALITY ASSURANCE
+
+## Verification on Windows
+
+- Python 3.13.2, existing system packages inherited by a pip-free virtual environment. No packages installed locally.
+- Seeded twice, 10,000 rows, 844 terms, 144,870 postings. Pytest 71 passed, 0 failed, 0 skipped. Ruff import and undefined-name checks passed.
+- All five benchmark sizes completed through 50,000 rows with candidate equivalence assertions. See docs/BENCHMARKS.md.
+- Vite production build passed in SCOUT_MODULES mode using existing React, Vite and Lucide. Only Vite caches were generated in local node_modules.
+- Browser smoke test on a separate SQLite file and ports 5174/8018. Verified suggestions and keyboard selection, typo acceptance and rejection, empty state, price/brand/rating filters, price order, page two, product explanation, six related products, URL restoration, five Lab views, analytics and saved benchmarks.
+- Checked desktop and a 390 x 844 mobile viewport, including the filter toggle. Fixed navigation cleanup and category clipping, then rechecked both.
+- Standard React Router, Tailwind and Recharts build delegated to GitHub Actions. Fresh installs and macOS/Linux instructions were not executed on this PC. No production deployment.

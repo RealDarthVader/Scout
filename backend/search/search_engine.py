@@ -1,11 +1,12 @@
-from time import perf_counter_ns
 from math import ceil
+from time import perf_counter_ns
+
 from .inverted_index import InvertedIndex
-from .trie import Trie, vocabulary
 from .ranking import Ranker
-from .tokenizer import normalize_query
 from .spell_checker import SpellChecker
+from .tokenizer import normalize_query
 from .top_k import get_top_k
+from .trie import Trie, vocabulary
 
 
 class SearchEngine:

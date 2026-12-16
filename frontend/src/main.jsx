@@ -122,13 +122,13 @@ function SearchBar({ initial, recent, save }) {
 }
 
 function Home({ recent, save }) {
-  const featured = useApi("products?page_size=6");
+  const featured = useApi("products?sort_by=reviews&page_size=6");
   const rated = useApi("products?sort_by=rating&page_size=6&in_stock=true");
   const categories = useApi("categories").data || [];
   const popular = useApi("analytics/popular-searches").data || [];
   return (
     <>
-      <section className="hero">
+      <section className="hero relative overflow-hidden">
         <div>
           <span className="eyebrow">Audio collection</span>
           <h1>Wireless headphones</h1>
@@ -152,7 +152,7 @@ function Home({ recent, save }) {
       </div>
       <Recent recent={recent} save={save} />
       <h2>Browse by category</h2>
-      <div className="strip">
+      <div className="strip flex gap-2">
         {categories.map(([c, s]) => (
           <a key={s} href={"#/search?subcategory=" + encodeURIComponent(s)}>
             <img width="44" loading="lazy" src={art(s)} alt="" />
@@ -189,7 +189,9 @@ function App() {
     set(list);
     localStorage.setItem("scout-recent", JSON.stringify(list));
   }
-  useEffect(() => window.scrollTo(0, 0), [route]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [route]);
   const q = params.get("q") || "";
   return (
     <>
