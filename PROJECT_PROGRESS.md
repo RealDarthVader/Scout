@@ -4,7 +4,7 @@ Checks indicate implementation. Verification is recorded separately below.
 
 - [x] 0 INITIAL PROJECT SETUP
 - [x] 1 PRODUCT DATASET
-- [ ] 2 DATABASE DESIGN
+- [x] 2 DATABASE DESIGN
 - [ ] 3 TEXT PREPROCESSING AND TOKENIZATION
 - [ ] 4 BASELINE LINEAR SEARCH
 - [ ] 5 INVERTED INDEX
