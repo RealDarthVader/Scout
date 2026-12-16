@@ -22,7 +22,7 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 17 SEARCH LAB
 - [x] 18 SEARCH ANALYTICS
 - [x] 19 PERFORMANCE BENCHMARKING
-- [ ] 20 BENCHMARK DASHBOARD
+- [x] 20 BENCHMARK DASHBOARD
 - [ ] 21 TESTING AND EDGE CASES
 - [ ] 22 DOCUMENTATION
 - [ ] 23 INTERVIEW PREPARATION

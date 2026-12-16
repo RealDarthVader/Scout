@@ -1,3 +1,4 @@
+import Benchmarks from "./Benchmarks";
 import Analytics from "./Analytics";
 import Lab from "./Lab";
 import Detail from "./Detail";
@@ -173,8 +174,9 @@ function Home({ recent, save }) {
 }
 const pages = {
   "/": "Explore",
-  "/analytics": "Analytics",
   "/lab": "Search Lab",
+  "/benchmarks": "Benchmarks",
+  "/analytics": "Analytics",
 };
 function App() {
   const route = useRoute();
@@ -214,6 +216,12 @@ function App() {
       <main>
         {path.startsWith("/product/") ? (
           <Detail key={route} path={path} params={params} />
+        ) : path === "/lab" ? (
+          <Lab key={route} params={params} />
+        ) : path === "/analytics" ? (
+          <Analytics />
+        ) : path === "/benchmarks" ? (
+          <Benchmarks />
         ) : path === "/search" ? (
           <Results params={params} />
         ) : (
