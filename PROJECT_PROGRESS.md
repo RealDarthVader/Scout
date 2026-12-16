@@ -7,7 +7,7 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 2 DATABASE DESIGN
 - [x] 3 TEXT PREPROCESSING AND TOKENIZATION
 - [x] 4 BASELINE LINEAR SEARCH
-- [ ] 5 INVERTED INDEX
+- [x] 5 INVERTED INDEX
 - [ ] 6 TRIE-BASED AUTOCOMPLETE
 - [ ] 7 SPELLING CORRECTION
 - [ ] 8 TF-IDF PRODUCT RANKING
