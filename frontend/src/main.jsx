@@ -1,3 +1,4 @@
+import Lab from "./Lab";
 import Detail from "./Detail";
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
@@ -169,7 +170,7 @@ function Home({ recent, save }) {
     </>
   );
 }
-const pages = { "/": "Explore" };
+const pages = { "/": "Explore", "/lab": "Search Lab" };
 function App() {
   const route = useRoute();
   const [path, query = ""] = route.split("?");
