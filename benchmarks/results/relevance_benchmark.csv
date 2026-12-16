@@ -1,0 +1,23 @@
+query,label,p5,p10,recall10,rr
+smartphone,Smartphone,1.0,1.0,0.016,1.0
+mobile,Smartphone,1.0,1.0,0.016,1.0
+gaming laptop,Laptop,1.0,1.0,0.016,1.0
+wireless headphones,Headphones,1.0,1.0,0.016,1.0
+earbuds,Earphones,1.0,1.0,0.016,1.0
+headphons,Headphones,1.0,1.0,0.016,1.0
+wireles mouse,Mouse,1.0,1.0,0.016,1.0
+smartwatch,Smartwatch,1.0,1.0,0.016,1.0
+gaming keyboard,Keyboard,1.0,1.0,0.016,1.0
+wireless gaming mouse,Mouse,1.0,1.0,0.016,1.0
+camera,Camera,1.0,1.0,0.016,1.0
+fan,Fan,1.0,1.0,0.016,1.0
+blender,Blender,1.0,1.0,0.016,1.0
+python guide,Guide,1.0,1.0,0.016,1.0
+running shoes,Shoes,1.0,1.0,0.016,1.0
+cotton t-shirt,T-Shirt,1.0,1.0,0.016,1.0
+backpack,Backpack,1.0,1.0,0.016,1.0
+tennis racket,Racket,1.0,1.0,0.016,1.0
+notebook,Notebook,1.0,1.0,0.016,1.0
+laptop,Laptop,1.0,1.0,0.016,1.0
+sony,Headphones,0.2,0.1,0.0016,0.3333333333333333
+bluetooth,Earphones,0.0,0.0,0.0,0
