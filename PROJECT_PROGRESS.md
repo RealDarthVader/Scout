@@ -9,7 +9,7 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 4 BASELINE LINEAR SEARCH
 - [x] 5 INVERTED INDEX
 - [x] 6 TRIE-BASED AUTOCOMPLETE
-- [ ] 7 SPELLING CORRECTION
+- [x] 7 SPELLING CORRECTION
 - [ ] 8 TF-IDF PRODUCT RANKING
 - [ ] 9 TOP-K RESULT RETRIEVAL
 - [ ] 10 COMPLETE SEARCH PIPELINE
