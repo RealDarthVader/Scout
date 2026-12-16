@@ -16,7 +16,7 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 11 FILTERING AND SORTING
 - [x] 12 RELATED PRODUCT RECOMMENDATIONS
 - [x] 13 FASTAPI BACKEND
-- [ ] 14 FRONTEND DESIGN
+- [x] 14 FRONTEND DESIGN
 - [ ] 15 HOME PAGE AND SEARCH EXPERIENCE
 - [ ] 16 PRODUCT DETAIL PAGE
 - [ ] 17 SEARCH LAB
