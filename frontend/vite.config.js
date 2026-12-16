@@ -16,7 +16,7 @@ alias["@platform"] = path.resolve(
 );
 export default {
   server: {
-    proxy: { "/api": process.env.VITE_API || "http://127.0.0.1:8000" },
+    proxy: { "/api": process.env.VITE_API || "http://127.0.0.1:8017" },
   },
   plugins: shared
     ? []
