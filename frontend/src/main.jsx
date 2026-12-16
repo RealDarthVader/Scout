@@ -1,3 +1,4 @@
+import Analytics from "./Analytics";
 import Lab from "./Lab";
 import Detail from "./Detail";
 import React, { useEffect, useState } from "react";
@@ -170,7 +171,11 @@ function Home({ recent, save }) {
     </>
   );
 }
-const pages = { "/": "Explore", "/lab": "Search Lab" };
+const pages = {
+  "/": "Explore",
+  "/analytics": "Analytics",
+  "/lab": "Search Lab",
+};
 function App() {
   const route = useRoute();
   const [path, query = ""] = route.split("?");
