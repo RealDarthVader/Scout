@@ -6,7 +6,7 @@ Checks indicate implementation. Verification is recorded separately below.
 - [x] 1 PRODUCT DATASET
 - [x] 2 DATABASE DESIGN
 - [x] 3 TEXT PREPROCESSING AND TOKENIZATION
-- [ ] 4 BASELINE LINEAR SEARCH
+- [x] 4 BASELINE LINEAR SEARCH
 - [ ] 5 INVERTED INDEX
 - [ ] 6 TRIE-BASED AUTOCOMPLETE
 - [ ] 7 SPELLING CORRECTION
