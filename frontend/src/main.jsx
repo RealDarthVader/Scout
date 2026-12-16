@@ -1,3 +1,4 @@
+import Detail from "./Detail";
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Compass, Search, X, ArrowRight } from "lucide-react";
@@ -205,7 +206,9 @@ function App() {
         </div>
       </header>
       <main>
-        {path === "/search" ? (
+        {path.startsWith("/product/") ? (
+          <Detail key={route} path={path} params={params} />
+        ) : path === "/search" ? (
           <Results params={params} />
         ) : (
           <Home recent={recent} save={save} />
